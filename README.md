@@ -22,6 +22,19 @@ https://github.com/user-attachments/assets/f035f8b6-d425-4015-ae95-e2f029020b50
 
 <sub>Simulación con datos ficticios. De izquierda a derecha: criterios de la sentencia con su cita, lectura del Detalle del beneficio, resultado y escrito «Presenta liquidación».</sub>
 
+### Video: oficios desde el despacho, con la transcripción del auto
+
+https://github.com/user-attachments/assets/08bada9c-00bd-4bf6-974a-c832ac87c606
+
+<p>
+<img src="https://github.com/user-attachments/assets/db506be2-3715-4487-acbe-87f77b907372" width="24%" alt="El despacho que ordena el embargo">
+<img src="https://github.com/user-attachments/assets/b88b13e0-f904-40cf-822d-d119bf4bda5c" width="24%" alt="El pedido a Clara">
+<img src="https://github.com/user-attachments/assets/cee7ea4d-3f03-46d0-a4fa-e08102cd837a" width="24%" alt="Clara informa qué oficios hizo y qué falta completar">
+<img src="https://github.com/user-attachments/assets/6c33f77c-4b9d-4cea-8bfa-fd66292b330e" width="24%" alt="Oficio al Registro de la Propiedad Inmueble">
+</p>
+
+<sub>Simulación con datos ficticios. De izquierda a derecha: el despacho que ordena el embargo, el pedido a Clara, los tres oficios con lo que falta completar, y el oficio al Registro de la Propiedad Inmueble con la parte pertinente del auto transcripta.</sub>
+
 ---
 
 ## En números
