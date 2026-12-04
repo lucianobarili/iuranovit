@@ -22,6 +22,19 @@ https://github.com/user-attachments/assets/f035f8b6-d425-4015-ae95-e2f029020b50
 
 <sub>Simulation with fictitious data, interface in Spanish. Left to right: criteria from the judgment with their citation, reading of the ANSES benefit statement, result, and the filing that submits the calculation.</sub>
 
+### Video: court orders from the ruling, with the order transcribed
+
+https://github.com/user-attachments/assets/08bada9c-00bd-4bf6-974a-c832ac87c606
+
+<p>
+<img src="https://github.com/user-attachments/assets/db506be2-3715-4487-acbe-87f77b907372" width="24%" alt="The ruling that orders the attachment">
+<img src="https://github.com/user-attachments/assets/b88b13e0-f904-40cf-822d-d119bf4bda5c" width="24%" alt="The request to Clara">
+<img src="https://github.com/user-attachments/assets/cee7ea4d-3f03-46d0-a4fa-e08102cd837a" width="24%" alt="Clara reports which orders it drafted and what is missing">
+<img src="https://github.com/user-attachments/assets/6c33f77c-4b9d-4cea-8bfa-fd66292b330e" width="24%" alt="Order to the Real Estate Registry">
+</p>
+
+<sub>Simulation with fictitious data, interface in Spanish. Left to right: the ruling that orders the attachment, the request to Clara, the three court orders with what is still missing, and the order to the Real Estate Registry with the relevant part of the ruling transcribed.</sub>
+
 ---
 
 ## By the numbers
