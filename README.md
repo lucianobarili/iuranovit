@@ -9,6 +9,19 @@
 
 Su asistente se llama **Clara**: conversa con el abogado, lee sus expedientes, busca en la ley y la jurisprudencia y redacta escritos listos para revisar y firmar. El modelo redacta; el sistema verifica cada cita, cada artículo y cada fecha antes de que la respuesta llegue al abogado.
 
+### Video: una liquidación previsional, de la sentencia al escrito
+
+https://github.com/user-attachments/assets/f035f8b6-d425-4015-ae95-e2f029020b50
+
+<p>
+<img src="https://github.com/user-attachments/assets/bd9d1cfe-cd6f-41ee-88e0-90ca5372e2da" width="24%" alt="Se leen los criterios de la sentencia, cada uno con su cita">
+<img src="https://github.com/user-attachments/assets/d489173a-34d6-4650-9315-6cf84033ddf4" width="24%" alt="Se lee el Detalle del beneficio de ANSES">
+<img src="https://github.com/user-attachments/assets/c9f3d97c-58c5-4594-a52e-6a3a1a6dfc5a" width="24%" alt="Resultado de la liquidación">
+<img src="https://github.com/user-attachments/assets/29e29734-1222-4f82-9d89-f367fa9542a1" width="24%" alt="Escrito Presenta liquidación">
+</p>
+
+<sub>Simulación con datos ficticios. De izquierda a derecha: criterios de la sentencia con su cita, lectura del Detalle del beneficio, resultado y escrito «Presenta liquidación».</sub>
+
 ---
 
 ## En números
