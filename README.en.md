@@ -9,6 +9,19 @@
 
 Its assistant is called **Clara**: it talks with the lawyer, reads their case files, searches statutes and case law, and drafts filings ready to review and sign. The model drafts; the system verifies every citation, every statutory article and every date before the answer reaches the lawyer.
 
+### Video: a pension calculation, from judgment to filing
+
+https://github.com/user-attachments/assets/f035f8b6-d425-4015-ae95-e2f029020b50
+
+<p>
+<img src="https://github.com/user-attachments/assets/bd9d1cfe-cd6f-41ee-88e0-90ca5372e2da" width="24%" alt="Criteria read from the judgment, each with its citation">
+<img src="https://github.com/user-attachments/assets/d489173a-34d6-4650-9315-6cf84033ddf4" width="24%" alt="Reading the ANSES benefit statement">
+<img src="https://github.com/user-attachments/assets/c9f3d97c-58c5-4594-a52e-6a3a1a6dfc5a" width="24%" alt="Calculation result">
+<img src="https://github.com/user-attachments/assets/29e29734-1222-4f82-9d89-f367fa9542a1" width="24%" alt="Filing that submits the calculation">
+</p>
+
+<sub>Simulation with fictitious data, interface in Spanish. Left to right: criteria from the judgment with their citation, reading of the ANSES benefit statement, result, and the filing that submits the calculation.</sub>
+
 ---
 
 ## By the numbers
